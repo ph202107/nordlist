@@ -1,6 +1,6 @@
 #!/bin/bash
-# Tested with NordVPN Version 6.1.0 on Linux Mint 22.3
-VERSION="2026.11.18"
+# Tested with NordVPN Version 6.1.1 on Linux Mint 22.3
+VERSION="2026.11.26"
 #
 # Unofficial bash script to use with the NordVPN Linux CLI.
 # Tested on Linux Mint with gnome-terminal and Bash v5.
@@ -167,7 +167,7 @@ default_dns="103.86.96.100 103.86.99.100"; dnsdesc="Nord"
 # Specify a VPN hostname to use for testing while the VPN is off.
 # For example the VPN server configured on a local router.
 # Can still enter any hostname later, this is just a default choice.
-default_vpnhost="ca1576.nordvpn.com"
+default_vpnhost="us14375.nordvpn.com"
 #
 # Specify any hostname to lookup when testing DNS response time.
 # Can also enter a different hostname later.
@@ -4341,7 +4341,7 @@ function allservers_menu {
                 heading "Search by Server Hostname" "txt"
                 echo "The complete record for a particular server stored in:"
                 echo -e "${EColor}$serversfile${Color_Off}"
-                echo "For example 'us9723.nordvpn.com'"
+                echo "For example 'us14375.nordvpn.com'"
                 echo
                 echo -e "${FColor}(Leave blank to quit)${Color_Off}"
                 echo
@@ -5413,15 +5413,7 @@ function exit_status {
             fi
         fi
         if [[ "$exitping" =~ ^[Yy]$ ]]; then
-            if [[ "${protocol,,}" == *"openvpn"* ]]; then
-                echo -ne "$techpro - Ping the External IP"
-                if [[ ! "$exitip" =~ ^[Yy]$ ]]; then
-                    echo -ne " (Set ${FColor}exitip=\"y\"${Color_Off} to enable)"
-                fi
-                echo
-            else
-                ping_host "$ipaddr" "stats" "$nordhost"
-            fi
+            ping_host "$ipaddr" "stats" "$nordhost"
             echo
         fi
         if [[ "$exitload" =~ ^[Yy]$ ]]; then
@@ -5437,12 +5429,12 @@ function exit_status {
     if [[ "$exitip" =~ ^[Yy]$ ]]; then
         ipinfo_curl
         if [[ "$status" == "connected" && "$exitping" =~ ^[Yy]$ && -n "$extip" ]]; then
-            if [[ "${protocol,,}" == *"openvpn"* || "$meshrouting" == "true" ]]; then
-                # ping the external IP when using OpenVPN or Meshnet Routing
+            if [[ "$meshrouting" == "true" ]]; then
+                # also ping the external IP when using Meshnet Routing
                 ping_host "$extip" "stats" "External IP"
                 echo
             elif [[ "$server" == *"-"* && "$server" != *"onion"* ]]; then
-                # ping both hops of Double-VPN servers when using NordLynx
+                # ping both hops of Double-VPN servers
                 ping_host "$extip" "stats" "Double-VPN"
                 echo
             fi

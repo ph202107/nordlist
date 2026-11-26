@@ -15,6 +15,7 @@ available_versions=(
     "6.0.1 - 21 Oct 2026 Major update, numerous changes."
     "6.0.2 - 28 Oct 2026 Custom-DNS DNSSEC. Libtelio cert handling."
     "6.1.0 - 18 Nov 2026 LAN-DNS, AutoConnect, GUI, sanitize logs."
+    "6.1.1 - 26 Nov 2026 Updated security measures."
 )
 #
 # Default choice for the version to install, eg. "nordvpn" or "6.0.1"
