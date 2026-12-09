@@ -1,6 +1,6 @@
 #!/bin/bash
-# Tested with NordVPN Version 6.1.1 on Linux Mint 22.3
-VERSION="2026.11.26"
+# Tested with NordVPN Version 6.2.0 on Linux Mint 22.3
+VERSION="2026.12.09"
 #
 # Unofficial bash script to use with the NordVPN Linux CLI.
 # Tested on Linux Mint with gnome-terminal and Bash v5.

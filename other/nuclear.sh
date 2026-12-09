@@ -8,14 +8,11 @@ available_versions=(
     # These versions will be displayed on the selection menu.
     #=============================================================================|
     "nordvpn - Install the latest version available."
-    "4.6.0 - 20 Apr 2026 Fix DNS, logout, token, GUI changes, pause feature."
-    "5.2.0 - 01 Jul 2026 Switch server when down. GUI Pause feature. Meshnet fix."
-    "5.4.0 - 07 Sep 2026 OpenVPN-DCO, TPLite-RTP, AC fix, internal improvements."
-    "5.4.1 - 12 Oct 2026 Improved DNS reliability with systemd-resolved."
     "6.0.1 - 21 Oct 2026 Major update, numerous changes."
     "6.0.2 - 28 Oct 2026 Custom-DNS DNSSEC. Libtelio cert handling."
     "6.1.0 - 18 Nov 2026 LAN-DNS, AutoConnect, GUI, sanitize logs."
     "6.1.1 - 26 Nov 2026 Updated security measures."
+    "6.2.0 - 09 Dec 2026 NordLynx PQ is default, bug fixes, GUI changes."
 )
 #
 # Default choice for the version to install, eg. "nordvpn" or "6.0.1"
