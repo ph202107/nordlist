@@ -1,6 +1,6 @@
 #!/bin/bash
-# Tested with NordVPN Version 6.2.0 on Linux Mint 22.3
-VERSION="2026.12.09"
+# Tested with NordVPN Version 6.2.1 on Linux Mint 22.3
+VERSION="2026.12.16"
 #
 # Unofficial bash script to use with the NordVPN Linux CLI.
 # Tested on Linux Mint with gnome-terminal and Bash v5.
@@ -4136,7 +4136,7 @@ function allservers_update {
     # Lao_People's_Democratic_Republic / Lao_Peoples_Democratic_Republic
     #
     echo
-    echo -e "${EColor}Completed \u2705${Color_Off}" # unicode checkmark
+    echo -e "${EColor}Update Completed \u2705${Color_Off}" # unicode checkmark
     echo
     echo -e "Saved as: ${EColor}$virtualfile${Color_Off}"
     echo "File Size: $( du -k "$virtualfile" | cut -f1 ) KB"

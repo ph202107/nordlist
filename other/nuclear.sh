@@ -13,6 +13,7 @@ available_versions=(
     "6.1.0 - 18 Nov 2026 LAN-DNS, AutoConnect, GUI, sanitize logs."
     "6.1.1 - 26 Nov 2026 Updated security measures."
     "6.2.0 - 09 Dec 2026 NordLynx PQ is default, bug fixes, GUI changes."
+    "6.2.1 - 16 Dec 2026 Security improvements, GUI changes."
 )
 #
 # Default choice for the version to install, eg. "nordvpn" or "6.0.1"
